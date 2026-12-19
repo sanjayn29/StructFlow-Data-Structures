@@ -19,4 +19,20 @@ The engine in src/engine.ts builds immutable execution snapshots from stable nod
 
 The code viewer provides a concrete trace for the current input. The Python and C views reconstruct the execution for those inputs using node-table, storage-slot and link assignments. General-purpose algorithm implementations live in src/engine.ts.
 
+# 👨‍💻 Author
 
+**Sanjay N**
+
+🚀 Freelancer
+
+🐙 Email: sanjayn29.aiml@gmail.com
+
+🌐 Portfolio: https://sanjayn.me
+
+💼 LinkedIn: https://linkedin.com/in/sanjayn29
+
+---
+
+## ⭐ Support
+
+If you find this repository useful, please give it a ⭐ on GitHub.
